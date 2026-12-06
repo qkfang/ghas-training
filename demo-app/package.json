@@ -17,7 +17,7 @@
     "sqlite3": "5.0.0"
   },
   "devDependencies": {
-    "minimatch": "3.0.4",
-    "semver": "5.7.1"
+    "minimatch": "3.1.5",
+    "semver": "5.7.3"
   }
 }
